@@ -29,32 +29,52 @@ export const education = [
 
 export const projects = [
   {
+    title: "SmartSlate",
+    tech: "Next.js, Node.js, Express, MongoDB, Gemini",
+    category: "AI / SaaS",
+    date: "Dec 2026",
+    desc: "AI-driven meeting intelligence platform. Automated transcription and actionable insight extraction using Gemini 2.5 Flash.",
+    image: "/projects/smartslate.png"
+  },
+  {
+    title: "Drawly",
+    tech: "JS, HTML, CSS",
+    category: "Design Tool",
+    date: "Aug 2026",
+    desc: "Premium diagramming web app with minimalist canvas. Precision controls for creating architectural diagrams and sketches.",
+    image: "/projects/drawly.png"
+  },
+  {
     title: "NeuroGAN",
     tech: "PyTorch, TensorFlow, DCGAN",
     category: "AI / Healthcare",
     date: "Dec 2025",
-    desc: "Synthetic Data Augmentation for Alzheimer’s MRI. Developed GAN-based framework achieving 95.26% accuracy and 95.28% macro F1-score."
+    desc: "Synthetic Data Augmentation for Alzheimer’s MRI. Developed GAN-based framework achieving 95.26% accuracy and 95.28% macro F1-score.",
+    image: null
   },
   {
     title: "ROCKSURE AI",
     tech: "FastAPI, Scikit-Learn, Render",
     category: "ML / Deployment",
     date: "Sep 2025",
-    desc: "Real-Time Rockfall Risk Prediction System. Improved evacuation response speed by 33% through actionable risk insights."
+    desc: "Real-Time Rockfall Risk Prediction System. Improved evacuation response speed by 33% through actionable risk insights.",
+    image: null
   },
   {
     title: "Netflix Rec. System",
     tech: "Python, Scikit-Learn, Pandas",
     category: "Data Science",
     date: "Jul 2025",
-    desc: "Recommendation engine using collaborative filtering and content-based techniques for personalized content discovery."
+    desc: "Recommendation engine using collaborative filtering and content-based techniques for personalized content discovery.",
+    image: null
   },
   {
     title: "Pokédex",
     tech: "JS, Node.js, PokeAPI",
     category: "Full Stack",
     date: "2025",
-    desc: "Full-Stack Data Visualization & CLI Tool. Designed modern glassmorphism UI with interactive progress bars."
+    desc: "Full-Stack Data Visualization & CLI Tool. Designed modern glassmorphism UI with interactive progress bars.",
+    image: null
   }
 ];
 

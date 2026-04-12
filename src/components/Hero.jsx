@@ -2,7 +2,6 @@ import { motion } from 'framer-motion';
 import SpeedBackground from './SpeedBackground';
 import { Download, Mail, ChevronRight } from 'lucide-react';
 import { useState } from 'react';
-import NeonCore from './NeonCore';
 
 const Hero = () => {
   const [imgError, setImgError] = useState(false);

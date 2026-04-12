@@ -25,6 +25,12 @@ const Projects = () => {
                 <span className="year text-muted">{project.date}</span>
               </div>
               
+              {project.image && (
+                <div className="project-image-container">
+                  <img src={project.image} alt={project.title} className="project-image" />
+                </div>
+              )}
+              
               <h3 className="project-title">{project.title}</h3>
               
               <p className="project-desc">{project.desc}</p>
