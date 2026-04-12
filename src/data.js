@@ -50,7 +50,7 @@ export const projects = [
     category: "AI / Healthcare",
     date: "Dec 2025",
     desc: "Synthetic Data Augmentation for Alzheimer’s MRI. Developed GAN-based framework achieving 95.26% accuracy and 95.28% macro F1-score.",
-    image: null
+    image: "/projects/neurogan.png"
   },
   {
     title: "ROCKSURE AI",
@@ -58,7 +58,7 @@ export const projects = [
     category: "ML / Deployment",
     date: "Sep 2025",
     desc: "Real-Time Rockfall Risk Prediction System. Improved evacuation response speed by 33% through actionable risk insights.",
-    image: null
+    image: "/projects/rocksure.png"
   },
   {
     title: "Netflix Rec. System",
@@ -66,7 +66,7 @@ export const projects = [
     category: "Data Science",
     date: "Jul 2025",
     desc: "Recommendation engine using collaborative filtering and content-based techniques for personalized content discovery.",
-    image: null
+    image: "/projects/netflix.png"
   },
   {
     title: "Pokédex",
@@ -74,7 +74,7 @@ export const projects = [
     category: "Full Stack",
     date: "2025",
     desc: "Full-Stack Data Visualization & CLI Tool. Designed modern glassmorphism UI with interactive progress bars.",
-    image: null
+    image: "/projects/pokedex.png"
   }
 ];
 
