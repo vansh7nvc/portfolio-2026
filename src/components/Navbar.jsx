@@ -1,37 +1,52 @@
 import { useState, useEffect } from 'react';
+import { Printer } from 'lucide-react';
+
+const navItems = [
+  { href: '#home', label: 'Home' },
+  { href: '#research', label: 'Research' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#experience', label: 'Career' },
+  { href: '#certifications', label: 'Certs' },
+  { href: '#contact', label: 'Contact' },
+];
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener('scroll', handleScroll);
+    const handleScroll = () => setScrolled(window.scrollY > 24);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
   return (
-    <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-      <div className="container nav-container">
-        <div className="logo">
-           VANSH <span className="text-neon">|</span> RESUME
-        </div>
+    <header className={`navbar-wrapper ${scrolled ? 'scrolled' : ''}`}>
+      <nav className="navbar-pill" aria-label="Primary navigation">
+        <a href="#home" className="nav-brand">
+          <span className="nav-brand-dot" />
+          <span>VANSH</span>
+        </a>
+
         <div className="nav-links">
-          <a href="#home">HOME</a>
-          <a href="#research">RESEARCH</a>
-          <a href="#projects">PROJECTS</a>
-          <a href="#skills">SKILLS</a>
-          <a href="#experience">CAREER</a>
-          <a href="#certifications">CERTS</a>
-          <a href="#contact">CONTACT</a>
+          {navItems.map((item) => (
+            <a key={item.href} href={item.href} className="nav-link">
+              {item.label}
+            </a>
+          ))}
         </div>
-        
-        <button className="btn btn-outline" style={{ fontSize: '14px', padding: '8px 16px', clipPath: 'none', border: '1px solid var(--neon)', borderRadius: '4px' }} onClick={() => window.print()}>
-            EXPORT DATA
+
+        <button
+          type="button"
+          className="nav-action-btn"
+          onClick={() => window.print()}
+          title="Print or Export Resume"
+        >
+          <Printer size={15} />
+          <span>Export</span>
         </button>
-      </div>
-    </nav>
+      </nav>
+    </header>
   );
 };
 

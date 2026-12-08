@@ -1,35 +1,31 @@
 import { certifications } from '../data';
-import { motion } from 'framer-motion';
 import { Award } from 'lucide-react';
+import SpotlightCard from './SpotlightCard';
 
 const Certifications = () => {
   return (
-    <div className="section-padding" id="certifications">
+    <div className="section-padding bg-dark-alt" id="certifications">
       <div className="container">
         <div className="section-header">
-           <h2 className="section-title">LICENSE <span className="text-neon">TO DRIVE</span></h2>
+          <span className="section-eyebrow">CREDENTIALS</span>
+          <h2 className="section-title">
+            Licenses & <span className="text-neon">Certifications</span>
+          </h2>
         </div>
-        
+
         <div className="cert-grid">
           {certifications.map((cert, index) => (
-            <motion.div 
-              key={index}
-              className="cert-card"
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
-            >
-              <div className="cert-icon">
-                <Award size={32} color="var(--neon)" />
+            <SpotlightCard key={cert.name} delay={index * 0.06} className="cert-card-inner">
+              <div className="cert-top">
+                <div className="cert-icon-box">
+                  <Award size={20} color="var(--neon)" />
+                </div>
+                <span className="year text-muted">{cert.date}</span>
               </div>
-              <div className="cert-content">
-                <span className="cert-date text-muted">{cert.date}</span>
-                <h3 className="cert-title">{cert.name}</h3>
-                <p className="cert-issuer text-neon">{cert.issuer}</p>
-                <p className="cert-desc text-muted">{cert.desc}</p>
-              </div>
-            </motion.div>
+              <h3 className="cert-title">{cert.name}</h3>
+              <p className="cert-issuer text-neon">{cert.issuer}</p>
+              <p className="project-desc" style={{ marginBottom: 0 }}>{cert.desc}</p>
+            </SpotlightCard>
           ))}
         </div>
       </div>

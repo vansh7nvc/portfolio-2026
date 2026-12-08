@@ -1,30 +1,20 @@
-import { motion, useScroll, useSpring } from "framer-motion";
+import { motion, useScroll, useSpring } from 'framer-motion';
 
 const LapProgress = () => {
-    const { scrollYProgress } = useScroll();
-    const scaleX = useSpring(scrollYProgress, {
-        stiffness: 100,
-        damping: 30,
-        restDelta: 0.001
-    });
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 200,
+    damping: 30,
+    restDelta: 0.001,
+  });
 
-    return (
-        <motion.div
-            className="progress-bar"
-            style={{ 
-                scaleX,
-                position: 'fixed',
-                top: 0,
-                left: 0,
-                right: 0,
-                height: '6px',
-                background: 'var(--neon)',
-                transformOrigin: '0%',
-                zIndex: 10000,
-                boxShadow: '0 0 10px var(--neon)'
-            }}
-        />
-    );
+  return (
+    <motion.div
+      className="scroll-progress-bar"
+      style={{ scaleX }}
+      aria-hidden="true"
+    />
+  );
 };
 
 export default LapProgress;
