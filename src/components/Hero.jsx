@@ -28,8 +28,8 @@ const Hero = () => {
           </h1>
           
           <p className="hero-subtitle">
-            Full Stack Developer & <br/>
-            High Performance Designer
+            AI / ML Engineer & <br/>
+            Full-Stack Developer
           </p>
 
           <div className="hero-actions">

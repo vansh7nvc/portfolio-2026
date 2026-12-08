@@ -1,22 +1,5 @@
 import { motion } from 'framer-motion';
-
-const skillCategories = [
-  {
-    name: "POWER UNIT (LANGUAGES)",
-    items: ["Python", "C++", "JavaScript", "SQL", "C"],
-    level: 92
-  },
-  {
-    name: "AERODYNAMICS (ML/AI)",
-    items: ["PyTorch", "TensorFlow", "Scikit-Learn", "OpenCV", "GANs"],
-    level: 88
-  },
-  {
-    name: "CHASSIS (WEB/TOOLS)",
-    items: ["React", "Node.js", "FastAPI", "Git", "Docker"],
-    level: 85
-  }
-];
+import { skillCategories } from '../data';
 
 const Skills = () => {
   return (
@@ -27,10 +10,11 @@ const Skills = () => {
         <div className="telemetry-grid">
           {skillCategories.map((cat, idx) => (
             <motion.div 
-              key={idx}
+              key={cat.name}
               className="telemetry-card"
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
             >
               <div className="telemetry-header">
@@ -43,13 +27,14 @@ const Skills = () => {
                   className="telemetry-bar-fill"
                   initial={{ width: 0 }}
                   whileInView={{ width: `${cat.level}%` }}
+                  viewport={{ once: true }}
                   transition={{ duration: 1.5, ease: "circOut" }}
                 />
               </div>
 
               <div className="telemetry-items">
-                {cat.items.map((item, i) => (
-                  <span key={i} className="telemetry-tag">{item}</span>
+                {cat.items.map((item) => (
+                  <span key={item} className="telemetry-tag">{item}</span>
                 ))}
               </div>
             </motion.div>

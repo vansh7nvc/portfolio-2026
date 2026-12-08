@@ -1,5 +1,6 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Research from './components/Research';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
 import Certifications from './components/Certifications';
@@ -29,17 +30,20 @@ function App() {
             <section id="home">
               <Hero />
             </section>
-            <section id="skills">
-              <Skills />
-            </section>
-            <section id="certifications">
-              <Certifications />
+            <section id="research">
+              <Research />
             </section>
             <section id="projects">
               <Projects />
             </section>
+            <section id="skills">
+              <Skills />
+            </section>
             <section id="experience">
               <ExperienceCircuit />
+            </section>
+            <section id="certifications">
+              <Certifications />
             </section>
             <section id="contact">
               <Contact />

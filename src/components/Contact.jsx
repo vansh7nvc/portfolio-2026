@@ -1,5 +1,5 @@
 import { profile } from '../data';
-import { Mail, Phone, Linkedin, Github } from 'lucide-react';
+import { Mail, Phone, Linkedin, Github, BookOpen } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -19,12 +19,17 @@ const Contact = () => {
         </div>
 
         <div className="social-row">
-           <a href={profile.socials.linkedin} className="social-icon">
+           <a href={profile.socials.linkedin} target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="LinkedIn">
              <Linkedin size={32} />
            </a>
-           <a href={profile.socials.github} className="social-icon">
+           <a href={profile.socials.github} target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="GitHub">
              <Github size={32} />
            </a>
+           {profile.socials.springer && (
+             <a href={profile.socials.springer} target="_blank" rel="noopener noreferrer" className="social-icon" aria-label="Springer Nature Publication">
+               <BookOpen size={32} />
+             </a>
+           )}
         </div>
       </div>
     </div>

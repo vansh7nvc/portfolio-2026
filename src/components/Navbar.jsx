@@ -19,10 +19,11 @@ const Navbar = () => {
         </div>
         <div className="nav-links">
           <a href="#home">HOME</a>
-          <a href="#skills">SKILLS</a>
-          <a href="#certifications">CERTIFICATIONS</a>
+          <a href="#research">RESEARCH</a>
           <a href="#projects">PROJECTS</a>
+          <a href="#skills">SKILLS</a>
           <a href="#experience">CAREER</a>
+          <a href="#certifications">CERTS</a>
           <a href="#contact">CONTACT</a>
         </div>
         
